@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./bootstrap.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <a class="navbar-brand" href="#"><img src="./img/logo.png" alt="" /></a>
+        <ul class="navbar-menu d-xl-flex d-none navbar-nav flex-row gap-5">
+          <li><a href="#!" class="nav-link">Каталог</a></li>
+          <li><a href="#!" class="nav-link">Акции</a></li>
+          <li><a href="#!" class="nav-link">Доставка</a></li>
+          <li><a href="#!" class="nav-link">Контакты</a></li>
+        </ul>
+        <ul class="navbar-nav d-xl-flex d-none flex-row gap-4">
+          <li>
+            <a href="#!" class="nav-link"
+              ><i class="fa-solid fa-magnifying-glass"></i
+            ></a>
+          </li>
+          <li>
+            <a href="#!" class="nav-link"
+              ><i class="fa-regular fa-heart"></i
+            ></a>
+          </li>
+          <li>
+            <a href="#!" class="nav-link"
+              ><i class="fa-solid fa-cart-shopping"></i
+            ></a>
+          </li>
+        </ul>
+        <button
+          class="navbar-toggler d-xl-none d-flex"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="line w-100"></div>
+        <div
+          class="offcanvas offcanvas-end"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">TOTEMBO</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-menu navbar-nav gap-1">
+              <li><a href="#!" class="nav-link">Часы</a></li>
+              <li><a href="#!" class="nav-link">Кольца</a></li>
+              <li><a href="#!" class="nav-link">Серьги</a></li>
+              <li><a href="#!" class="nav-link">Браслеты</a></li>
+              <li><a href="#!" class="nav-link">Клатчи</a></li>
+              <li><a href="#!" class="nav-link">Цепочки</a></li>
+            </ul>
+            <ul class="navbar-nav flex-row gap-4">
+              <li><a href="#!" class="nav-link">RU</a></li>
+              <li>
+                <a href="#!" class="nav-link"
+                  ><i class="fa-regular fa-heart"></i
+                ></a>
+              </li>
+              <li>
+                <a href="#!" class="nav-link"
+                  ><i class="fa-solid fa-cart-shopping"></i
+                ></a>
+              </li>
+              <li>
+                <a href="#!" class="nav-link"
+                  ><i class="fa-regular fa-user"></i
+                ></a>
+              </li>
+              <li>
+                <a href="#!" class="nav-link"
+                  ><i class="fa-solid fa-magnifying-glass"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- navbar end -->
+    <!-- katalog -->
+    <div class="katalog">
+      <div class="container">
+        <div class="row d-flex align-items-center justify-content-center">
+          <div class="col-6">
+            <div class="yoz p-3">
+              <h1>Весна/Лето 2019</h1>
+              <h3 class="mb-4">Коллекция</h3>
+              <h3 class="fw-light">
+                Швейцарские часы в наличии в Москве и с доставкой по всему миру
+              </h3>
+              <button class="btn bg-dark rounded-0 text-white p-3">
+                Смотреть каталог
+              </button>
+            </div>
+          </div>
+          <div class="col-6">
+            <img class="w-100" src="./img/header_bg.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- katalog end -->
+    <!-- model -->
+    <div class="model">
+      <div class="container">
+        <h2 class="fw-light text-center mt-5">Популярные модели</h2>
+        <h4 class="title fw-light text-end mb-5">Смотреть все</h4>
+        <div class="row">
+          <div class="col-lg-4 col-sm-6 col-12">
+            <div
+              class="soat d-flex flex-column justify-content-center align-items-center"
+            >
+              <h3>RADO</h3>
+              <h5>65 300 ₽</h5>
+              <img class="img-fluid" src="./img/Rado.png" alt="" />
+              <p class="text-center">Подробнее</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-sm-6 col-12">
+            <div
+              class="soat d-flex flex-column justify-content-center align-items-center"
+            >
+              <h3>BVLGARI</h3>
+              <h5>81 700 ₽</h5>
+              <img class="img-fluid"  src="./img/bvlgari.png" alt="" />
+              <p class="text-center">Подробнее</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-sm-6 col-12">
+            <div
+              class="soat d-flex flex-column justify-content-center align-items-center"
+            >
+              <h3>BVLGARI</h3>
+              <h5>72 700 ₽</h5>
+              <img class="img-fluid"  src="./img/bvlgari2.png" alt="" />
+              <p class="text-center">Подробнее</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- model end -->
+    <!-- kachestvo -->
+    <div class="kachestvo mt-5">
+      <div class="container">
+        <div class="row d-flex align-items-center justify-content-center">
+          <div class="col-lg-6 col-12">
+            <img class="w-100" src="./img/photo_banner.jpg" alt="" />
+          </div>
+          <div class="col-lg-6 col-12">
+            <div class="text p-5">
+              <h2>Подлинное качество</h2>
+              <p>
+                Все часы производятся в Швейцарии и имеют сертификаты качества.
+                Настоящие швейцарские часы — это предмет гордости и престижа.
+              </p>
+              <button class="btun bg- rounded-0 text-white p-3">
+                Смотреть каталог
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- kachestvo end -->
+    <!-- news -->
+    <div class="news mt-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 col-12">
+            <div class="title d-flex flex-column">
+              <h3>Следите за нашими новостями</h3>
+              <p>
+                Подписывайтесь на
+                <span class="fw-bold"> @conquest_watch </span> в соцсетях и
+                узнавайте о новинках и акциях первыми.
+              </p>
+              <div class="icon">
+                <i class="fa-brands fa-facebook fs-4"></i>
+                <i class="fa-brands fa-instagram fs-4"></i>
+                <i class="fa-brands fa-twitter fs-4"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-12"> 
+            <div class="row align-items-center gy-2">
+              <div class="col-sm-4 col-10">
+               <div class="d-flex flex-column gap-3">
+                 <img class="w-100" src="./img/photo_1.jpg" alt="" />
+                 <img class="w-100" src="./img/photo_2.jpg" alt="" />
+               </div>
+              </div>
+              <div class="col-sm-6 col-10">
+                <div class="md">
+                  <img class="w-100" src="./img/photo_3.jpg" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- news end -->
+    <div class="footer  mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-sm-6">
+            <div class="totembo">
+              <ul class="d-flex flex-column gap-3">
+                <li class="text-white mb-2"><a href="#!"></a><img src="./img/logo.png" alt=""></li>
+                <li class="text-white"><a href="#!"></a>8(499)450-47-9</li>
+                <li class="text-white"><a href="#!"></a>info@conquest.watch.ru</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-sm-6">
+            <div class="totembo">
+              <ul class="d-flex flex-column gap-3">
+                <li class="text-white mb-2 fw-bold"><a href="#!"></a>о компании</li>
+                <li class="text-white"><a href="#!"></a>Наши магазины</li>
+                <li class="text-white"><a href="#!"></a>Вакансии</li>
+                <li class="text-white"><a href="#!"></a>Сертификаты</li>
+                <li class="text-white"><a href="#!"></a>Отзывы</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-sm-6">
+            <div class="totembo">
+              <ul class="d-flex flex-column gap-3">
+                <li class="text-white mb-2 fw-bold"><a href="#!"></a>покупателям</li>
+                <li class="text-white"><a href="#!"></a>Каталог товаров</li>
+                <li class="text-white"><a href="#!"></a>Как заказать?</li>
+                <li class="text-white"><a href="#!"></a>FAQ</li>
+                <li class="text-white"><a href="#!"></a>Корпоративным клиентам</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-sm-6">
+            <div class="totembo">
+              <ul class="d-flex flex-column gap-3">
+                <li class="text-white mb-2 fw-bold"><a href="#!"></a>оплата и доставка</li>
+                <li class="text-white"><a href="#!"></a>Способы оплаты</li>
+                <li class="text-white"><a href="#!"></a>Время доставки</li>
+                <li class="text-white"><a href="#!"></a>Гарантии и ремонт</li>
+                <li class="text-white"><a href="#!"></a>Возврат и компенсация</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./bootstrap.bundle.js"></script>
+  </body>
+</html>
